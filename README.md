@@ -4,7 +4,7 @@
 
 [Website](https://deskline.dev) - [Docs](https://deskline.dev/docs) - [API reference](api.md)
 
-Deskline gives your application live access to Manager.io, a accounting
+Deskline gives your application live access to Manager.io, an accounting
 service, through one API. Records are read and written against the
 connected Manager.io account as it changes. There is no synced copy and
 no cache layer between you and Manager.io: a list call returns what the
